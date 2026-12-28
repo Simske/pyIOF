@@ -66,7 +66,7 @@ class Contact(BaseXmlModel):
     modify_time: Optional[FlexDatetime] = attr(name="modifyTime", default=None)
 
 
-class PersonName(BaseXmlModel):
+class PersonName(BaseXmlModel, skip_empty=False):
     family_name: str = element(tag="Family", default="")
     given_name: str = element(tag="Given", default="")
 
